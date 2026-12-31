@@ -2,7 +2,7 @@
 
 An interactive Python simulation of Craig Reynolds' **Boids** algorithm built with `pygame-ce`. Demonstrates emergent flocking behavior using three local steering rules—**Alignment**, **Cohesion**, and **Separation**—with real-time predator evasion controlled by the mouse cursor.
 
-![Boids Simulation Demo](demo.gif)
+![Boids Simulation Demo](Boids-Simulation.gif)
 
 ## Features
 - **Emergent Flocking:** 80 autonomous agents following local vector-based steering rules with no central controller.
