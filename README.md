@@ -16,7 +16,7 @@ An interactive Python simulation of Craig Reynolds' **Boids** algorithm built wi
 
 ## How to Run Locally
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/boids-simulation.git
+git clone https://github.com/Sumedhaa728/boids-simulation.git
 cd boids-simulation
 python -m venv venv
 .\venv\Scripts\Activate.ps1
